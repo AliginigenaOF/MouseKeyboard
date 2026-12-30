@@ -47,7 +47,7 @@ A key bound as a hotkey is consumed by the app while it runs and is **not forwar
 
 The app installs global low-level keyboard and mouse hooks (`SetWindowsHookEx`) and injects input (`SendInput`). That is exactly how it records with a game focused, and it is also the behavior heuristic/ML engines associate with keyloggers, so some scanners flag unsigned builds as generic trojans (`Spy.Gen`, `Anomalous`, `ml.score`). This is a false positive, but you do not have to take my word for it: the full source is in this repository (`MouseKeyboard.cs`) and you can build the `.exe` yourself.
 
-VirusTotal result for the release binary: _add link here_
+VirusTotal result for the release binary: https://www.virustotal.com/gui/file/86e7b738e0de3020de1657a1c8fc941936c71e4acc4ad0af0c1acc6ff1478500
 
 ## Build from source
 
