@@ -47,7 +47,7 @@ Uma tecla definida como atalho é consumida pelo programa enquanto ele roda e **
 
 O programa instala hooks globais de teclado e mouse (`SetWindowsHookEx`) e injeta entradas (`SendInput`). É assim que ele grava com o jogo em foco, e também é o comportamento que mecanismos heurísticos e de aprendizado de máquina associam a keyloggers, então alguns antivírus marcam builds sem assinatura como trojans genéricos (`Spy.Gen`, `Anomalous`, `ml.score`). É um falso positivo, mas você não precisa confiar na minha palavra: o código-fonte completo está neste repositório (`MouseKeyboard.cs`) e você pode gerar o `.exe` por conta própria.
 
-Resultado do VirusTotal do binário da release: _adicionar link aqui_
+Resultado do VirusTotal do binário da release: https://www.virustotal.com/gui/file/86e7b738e0de3020de1657a1c8fc941936c71e4acc4ad0af0c1acc6ff1478500
 
 ## Compilar a partir do código
 
